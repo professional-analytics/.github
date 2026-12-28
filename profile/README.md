@@ -1,28 +1,28 @@
-# Applied Python
+# Professional Analytics
 
 <img
-src="https://raw.githubusercontent.com/applied-python/.github/main/docs/images/applied-python-banner.svg"
-alt="Applied Python: network lines with points of light moving along them"
+src="https://raw.githubusercontent.com/professional-analytics/.github/main/docs/images/professional-analytics-banner.svg"
+alt="Professional Analytics: network lines with points of light moving along them"
 width="100%">
 
-> Applied Python: professional tools and projects, one step at a time.
+> Professional Analytics: professional tools and projects, one step at a time.
 
-Applied Python is for working professionals who want to use Python
+Professional Analytics is for working professionals who want to use Python
 for analytics and everyday work.
 Use the tools professionals use:
 Git, GitHub, VS Code, and uv.
 
 ## Start Here
 
-**[Set up your computer](https://applied-python.github.io/setup/)**:
+**[Set up your computer](https://professional-analytics.github.io/setup/)**:
 with instructions for Windows, macOS, and Linux.
 Once per computer.
 
-Source: [applied-python/setup](https://github.com/applied-python/setup)
+Source: [professional-analytics/setup](https://github.com/professional-analytics/setup)
 
 ## EPIC Workflows
 
-**[Explore an existing project, perform a first modification, implement your custom project, and communicate results professionally.](https://applied-python.github.io/epic/)**
+**[Explore an existing project, perform a first modification, implement your custom project, and communicate results professionally.](https://professional-analytics.github.io/epic/)**
 
 Four reusable workflows for professional Python projects:
 
@@ -31,7 +31,7 @@ Four reusable workflows for professional Python projects:
 - **Implement** a custom project.
 - **Communicate** results professionally.
 
-Source: [applied-python/epic](https://github.com/applied-python/epic)
+Source: [professional-analytics/epic](https://github.com/professional-analytics/epic)
 
 ## How Projects Work
 

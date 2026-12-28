@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="ap-title ap-desc">
-  <title id="ap-title">Applied Python</title>
-  <desc id="ap-desc">Network lines with points of light moving along them, beside the words Applied Python.</desc>
+  <title id="ap-title">Professional Analytics</title>
+  <desc id="ap-desc">Network lines with points of light moving along them, beside the words Professional Analytics.</desc>
   <style>
     .links path { fill: none; stroke: rgba(255,255,255,0.16); stroke-width: 1.2; }
     .nodes circle { fill: rgba(255,255,255,0.5); }
