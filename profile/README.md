@@ -7,8 +7,8 @@ width="100%">
 
 > Professional Analytics: professional tools and projects, one step at a time.
 
-Professional Analytics is for working professionals who want to use Python
-for analytics and everyday work.
+Professional Analytics is for working professionals who want to implement
+real-world analytics projects.
 Use the tools professionals use:
 Git, GitHub, VS Code, and uv.
 
@@ -47,3 +47,8 @@ so what you learn in one carries over to the next.
 - [Professional Python Project Explainer](https://pup-pack.github.io/professional-python-project-explainer/):
   explore the files and folders in a professional Python project
   and why each one is there.
+
+## For Streaming Data Projects Only
+
+- [Set Up Apache Kafka Message Broker](https://github.com/professional-analytics/kafka-setup)
+- [Use Kafka in Messaging Projects](https://github.com/professional-analytics/kafka)

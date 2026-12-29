@@ -26,11 +26,11 @@ the org that doesn't provide its own.
 
 ## Images
 
-| File                                    | Use                                                      |
+| File | Use |
 | --------------------------------------- | -------------------------------------------------------- |
 | `docs/images/professional-analytics-avatar.png` | Org avatar (512 x 512): upload in **Settings > Profile** |
-| `docs/images/professional-analytics-banner.svg` | Animated profile banner (respects reduced motion)        |
-| `docs/images/professional-analytics-banner.png` | Static banner for slides and social previews             |
+| `docs/images/professional-analytics-banner.svg` | Animated profile banner (respects reduced motion) |
+| `docs/images/professional-analytics-banner.png` | Static banner for slides and social previews |
 
 Edit the `.svg` files; regenerate the PNGs with:
 
