@@ -50,5 +50,5 @@ so what you learn in one carries over to the next.
 
 ## For Streaming Data Projects Only
 
-- [Set Up Apache Kafka Message Broker](https://github.com/professional-analytics/kafka-setup)
-- [Use Kafka in Messaging Projects](https://github.com/professional-analytics/kafka)
+- [Set Up Apache Kafka Message Broker](https://professional-analytics.github.io/kafka-setup/)
+- [Use Kafka in Messaging Projects](https://professional-analytics.github.io/kafka/)
