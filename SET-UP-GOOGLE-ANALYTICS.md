@@ -315,7 +315,7 @@ Confirm the output includes:
 
 ## Task 3. Verify Deploy Workflow
 
-The action 
+The action
 [deploy-zensical-ga-ai.yml](./.github/workflows/deploy-zensical-ga-ai.yml)
 includes steps **before** the `zensical build` step,
 so the JSON exists when the site is built.
