@@ -47,6 +47,9 @@ so what you learn in one carries over to the next.
 - [Professional Python Project Explainer](https://pup-pack.github.io/professional-python-project-explainer/):
   explore the files and folders in a professional Python project
   and why each one is there.
+- [Python Developer Tooling Handbook](https://pydevtools.com/):
+  learn what each Python tool does and why to use it,
+  including uv, Ruff, ty, and pytest.
 
 ## For Streaming Data Projects Only
 
