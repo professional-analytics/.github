@@ -2,7 +2,7 @@
 
 <img
 src="https://raw.githubusercontent.com/professional-analytics/.github/main/docs/images/professional-analytics-banner.svg"
-alt="Professional Analytics: network lines with points of light moving along them"
+alt="Professional Analytics: a colorful bar chart trending upward"
 width="100%">
 
 > Professional Analytics: professional tools and projects, one step at a time.
@@ -11,6 +11,15 @@ Professional Analytics is for working professionals who want to implement
 real-world analytics projects.
 Use the tools professionals use:
 Git, GitHub, VS Code, and uv.
+
+## Guides
+
+| Guide                                                                | Repository                                                           | Description                                                                |
+| -------------------------------------------------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| [Setup](https://professional-analytics.github.io/setup/)             | [setup](https://github.com/professional-analytics/setup)             | Prepare a computer for professional Python projects.                       |
+| [EPIC Workflows](https://professional-analytics.github.io/epic/)     | [epic](https://github.com/professional-analytics/epic)               | Explore, perform, implement, and communicate: workflows for every project. |
+| [Kafka Setup](https://professional-analytics.github.io/kafka-setup/) | [kafka-setup](https://github.com/professional-analytics/kafka-setup) | Set up Apache Kafka locally (streaming projects only).                     |
+| [Kafka](https://professional-analytics.github.io/kafka/)             | [kafka](https://github.com/professional-analytics/kafka)             | Start, use, and manage Kafka (streaming projects only).                    |
 
 ## Start Here
 
@@ -51,7 +60,11 @@ so what you learn in one carries over to the next.
   learn what each Python tool does and why to use it,
   including uv, Ruff, ty, and pytest.
 
-## For Streaming Data Projects Only
+## For Streaming Data Projects
 
 - [Set Up Apache Kafka Message Broker](https://professional-analytics.github.io/kafka-setup/)
 - [Use Kafka in Messaging Projects](https://professional-analytics.github.io/kafka/)
+
+## See Also
+
+[Additional resources](https://github.com/professional-analytics/.github/blob/main/docs/resources.md)
