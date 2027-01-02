@@ -194,13 +194,13 @@ In Cloudflare / your account / Workers & Pages / setup-assistant (or your worker
 5. Use **Add variable** to add the remaining rows, or save and repeat.
 6. Click **Deploy** to apply the changes.
 
-| Type | Variable Key         | Value                                                                          |
-| ---- | -------------------- | ------------------------------------------------------------------------------ |
-| Text | `GEMINI_MODEL`       | `gemini-3.6-flash`                                                             |
+| Type | Variable Key         | Value                                                                                  |
+| ---- | -------------------- | -------------------------------------------------------------------------------------- |
+| Text | `GEMINI_MODEL`       | `gemini-3.6-flash`                                                                     |
 | Text | `ALLOWED_ORIGINS`    | `https://professional-analytics.github.io,http://localhost:8000,http://127.0.0.1:8000` |
-| Text | `MAX_QUESTION_CHARS` | `1000`                                                                         |
-| Text | `MAX_CONTEXT_CHARS`  | `20000`                                                                        |
-| Text | `DAILY_CALLS_PER_IP` | `50`                                                                           |
+| Text | `MAX_QUESTION_CHARS` | `1000`                                                                                 |
+| Text | `MAX_CONTEXT_CHARS`  | `20000`                                                                                |
+| Text | `DAILY_CALLS_PER_IP` | `50`                                                                                   |
 
 Enter values without surrounding quotation or tic marks.
 
